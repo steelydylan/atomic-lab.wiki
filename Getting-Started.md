@@ -1,13 +1,72 @@
-Welcome to the atomic-lab wiki!
+# Getting Started
 
-# Installation
+#### 1. Install atomic-lab locally:
 
-npm
-`npm install atomic-lab`
+```sh
+$ npm install atomic-lab
+```
 
-or yarn
-`yarn add atomic-lab`
+#### 2. Initialize your project directory:
 
-if you have npx commands
+```sh
+$ $(npm bin)/atomic-lab init
+```
 
-`npx atomic-lab build`
+```
+Options:
+  --src Theme/Components directory (this directory will be compiled to the dist directory) [string]
+  --dist The directory Where Atomic Lab page will be created [string]
+  --sample Whether You want to get some sample components or not [boolean]
+```
+
+#### 3. Build Your Project:
+
+##### via command line
+
+```sh
+$ $(npm bin)/atomic-lab build
+```
+
+```
+Options:
+  --src Theme/Components directory (this directory will be compiled to the dist directory) [string]
+  --dist The directory Where Atomic Lab page will be created [string]
+  --markup You can choose from html/ejs/jade/haml [string]
+```
+
+##### build with gulp
+
+```js
+var gulp = require('gulp');
+var atomic = require('atomic-lab');
+var bs = require('browser-sync').create();
+
+gulp.task('atomic', function(){
+    atomic.build({
+      src:"./components",
+      dist:"./atomic-lab/resources/setting.json",
+      markup:"ejs"
+    }).then(bs.reload());
+});
+
+gulp.task('default', function () {
+    bs.init({
+        server: "./atomic-lab/"
+    });
+    gulp.watch('components/**',['atomic']);
+});
+```
+
+#### 4. Make sure that your Project looks like this:
+
+```
+Your Project/
+├── styleguide/
+│   └── components.json
+│   └── config.json
+│
+├── themes or components here (like WordPress theme)/
+│   └── ** (You have to watch here)
+```
+
+Through gulp, You have to update setting.json so that you can make new components to appear on `atomic-lab` pages
