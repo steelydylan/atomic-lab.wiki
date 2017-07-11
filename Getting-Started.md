@@ -2,26 +2,19 @@
 
 #### 1. Install atomic-lab locally:
 
+npm
+
 ```sh
 $ npm install atomic-lab
 ```
 
-#### 2. Initialize your project directory:
+or yarn
 
 ```sh
-$ $(npm bin)/atomic-lab init
+$ yarn add atomic-lab
 ```
 
-```
-Options:
-  --src Theme/Components directory (this directory will be compiled to the dist directory) [string]
-  --dist The directory Where Atomic Lab page will be created [string]
-  --sample Whether You want to get some sample components or not [boolean]
-```
-
-#### 3. Build Your Project:
-
-##### via command line
+#### 2. Build Styleguide
 
 ```sh
 $ $(npm bin)/atomic-lab build
@@ -31,10 +24,11 @@ $ $(npm bin)/atomic-lab build
 Options:
   --src Theme/Components directory (this directory will be compiled to the dist directory) [string]
   --dist The directory Where Atomic Lab page will be created [string]
+  --sample Whether You want to get some sample components or not [boolean]
   --markup You can choose from html/ejs/jade/haml [string]
 ```
 
-##### build with gulp
+##### Build with gulp
 
 ```js
 var gulp = require('gulp');
@@ -57,7 +51,7 @@ gulp.task('default', function () {
 });
 ```
 
-#### 4. Make sure that your Project looks like this:
+#### 3. Make sure that your Project looks like this:
 
 ```
 Your Project/
@@ -69,4 +63,4 @@ Your Project/
 │   └── ** (You have to watch here)
 ```
 
-Through gulp, You have to update setting.json so that you can make new components to appear on `atomic-lab` pages
+Through gulp, You have to update components.json so that you can make new components to appear on `atomic-lab` pages
