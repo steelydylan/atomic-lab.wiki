@@ -1,6 +1,4 @@
-# Getting Started
-
-#### 1. Install atomic-lab locally:
+## 1. Install atomic-lab locally:
 
 npm
 
@@ -14,7 +12,7 @@ or yarn
 $ yarn add atomic-lab
 ```
 
-#### 2. Build Styleguide
+## 2. Build Styleguide
 
 ```sh
 $ $(npm bin)/atomic-lab build
@@ -28,7 +26,7 @@ Options:
   --markup You can choose from html/ejs/jade/haml [string]
 ```
 
-##### Build with gulp
+### Build with gulp
 
 ```js
 var gulp = require('gulp');
@@ -51,7 +49,7 @@ gulp.task('default', function () {
 });
 ```
 
-#### 3. Make sure that your Project looks like this:
+### 3. Make sure that your Project looks like this:
 
 ```
 Your Project/
