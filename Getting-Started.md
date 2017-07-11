@@ -1,5 +1,7 @@
 Welcome to the atomic-lab wiki!
 
+# Installation
+
 npm
 `npm install atomic-lab`
 
