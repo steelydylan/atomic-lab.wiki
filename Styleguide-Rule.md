@@ -1,8 +1,7 @@
-# Grammer
 Comment tags should be written on your html/ejs/jade/haml files so to display component's info on atomic-lab.
 
 ## Document
-Following comment is necessary, so as to update `atomic-lab/resources/setting.json`
+Following comment is necessary, so as to update `components.json`
 
 ```html
 <!--@doc
