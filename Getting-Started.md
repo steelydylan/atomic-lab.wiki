@@ -14,8 +14,16 @@ $ yarn add atomic-lab
 
 ## 2. Build Styleguide
 
+via npm bin
+
 ```sh
 $ $(npm bin)/atomic-lab build
+```
+
+or npx
+
+```sh
+$ npx atomic-lab build
 ```
 
 ```
