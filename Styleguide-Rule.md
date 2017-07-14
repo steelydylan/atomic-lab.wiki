@@ -41,13 +41,13 @@ code here
 
 ### set default variable
 ```html
-<!--@template text="hoge" -->
-<p>{text}</p>
+<!--@template image="default.png" -->
+<img src="<%= image %>" />
 <!--@/template -->
 ```
 
 ### use template
 supporse that component's name is "main-visual"
 ```html
-<main-visual image="hoge.png"></main-visual>
+<main-visual image="override.png" />
 ```
