@@ -10,7 +10,7 @@ Following comment is necessary, so as to update `components.json`
 # @css ./common.sass
 -->
 ```
-After update above comment, you have to rerun `atomic.build()` to make `atomic-lab/resources/setting.json`
+After update above comment, you have to rerun `atomic.build()` to make `styleguide/components.json`
 
 ## Preview
 HTMLs Inside `preview tag` will be appeared on `Preview` panels
