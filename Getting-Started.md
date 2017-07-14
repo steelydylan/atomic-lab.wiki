@@ -44,7 +44,7 @@ var bs = require('browser-sync').create();
 gulp.task('atomic', function(){
     atomic.build({
       src:"./components",
-      dist:"./atomic-lab/resources/setting.json",
+      dist:"./styleguide",
       markup:"ejs"
     }).then(bs.reload());
 });
